@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - County SACCO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">CS</span><span><strong>County SACCO</strong><small>Save. Borrow. Grow.</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="main-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="loans.html">Loans</a>
+        <a class="active" href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Contact</p>
+      <h1>Reach the SACCO office</h1>
+      <p>Members can contact the office for registration, deposits, loan applications, and account support.</p>
+    </section>
+
+    <section class="section two-column">
+      <div class="info-panel">
+        <h2>Office details</h2>
+        <p><strong>Email:</strong> info@countysacco.example</p>
+        <p><strong>Phone:</strong> +254 712 345 678</p>
+        <p><strong>Address:</strong> County Headquarters, Ground Floor</p>
+        <p><strong>Hours:</strong> Monday to Friday, 8:00 AM - 5:00 PM</p>
+      </div>
+      <form class="tool-panel" id="contact-form">
+        <label>Full name<input type="text" id="contact-name" placeholder="Enter your name" required></label>
+        <label>Email address<input type="email" id="contact-email" placeholder="Enter your email" required></label>
+        <label>Message<textarea id="contact-message-field" placeholder="Write your message" required></textarea></label>
+        <button class="btn primary full" type="submit">Send Message</button>
+        <p class="form-message" id="contact-message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <nav class="pagination" aria-label="Page navigation">
+      <a class="page-link prev" href="loans.html">Previous</a>
+      <a class="page-link" href="loans.html">4</a>
+      <a class="page-link current" href="contact.html">5</a>
+      <a class="page-link" href="login.html">6</a>
+      <a class="page-link next" href="login.html">Next</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer"><p>&copy; 2026 County SACCO.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

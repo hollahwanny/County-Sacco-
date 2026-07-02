@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - County SACCO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">CS</span><span><strong>County SACCO</strong><small>Save. Borrow. Grow.</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="main-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="loans.html">Loans</a>
+        <a href="contact.html">Contact</a>
+        <a class="active" href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Login</p>
+      <h1>Member portal access</h1>
+      <p>This page represents a simple SACCO login area for members and staff.</p>
+    </section>
+
+    <section class="section two-column login-wrap">
+      <div class="info-panel">
+        <h2>Member access</h2>
+        <p>Sign in with your member number and password to view loan status, savings balance, and account messages.</p>
+        <p>If you are not yet a member, please submit a membership request from the home page.</p>
+      </div>
+      <form class="tool-panel login-card" id="login-form">
+        <label>Member number<input type="text" id="member-number" placeholder="Example: CS00124" required></label>
+        <label>Password<input type="password" id="password" placeholder="Enter password" required></label>
+        <button class="btn primary full" type="submit">Login</button>
+        <p class="form-message" id="login-message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <nav class="pagination" aria-label="Page navigation">
+      <a class="page-link prev" href="contact.html">Previous</a>
+      <a class="page-link" href="contact.html">5</a>
+      <a class="page-link current" href="login.html">6</a>
+      <span class="page-link disabled">Next</span>
+    </nav>
+  </main>
+
+  <footer class="site-footer"><p>&copy; 2026 County SACCO.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

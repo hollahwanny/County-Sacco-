@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loans - County SACCO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">CS</span><span><strong>County SACCO</strong><small>Save. Borrow. Grow.</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="main-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a class="active" href="loans.html">Loans</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Loans</p>
+      <h1>Affordable credit for SACCO members</h1>
+      <p>Members can estimate repayments before applying for development, emergency, school fees, or business loans.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Why choose us</p>
+        <h2>Loans built for your life and business</h2>
+        <p>Flexible repayment, fast decisions, and local member support help you borrow with clarity and confidence.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="icon">⚡</div>
+          <h3>Fast approval</h3>
+          <p>Submit your application quickly and receive a decision in days so you can plan with certainty.</p>
+        </article>
+        <article class="service-card">
+          <div class="icon">📉</div>
+          <h3>Competitive rates</h3>
+          <p>Enjoy member-focused interest rates with clear repayment terms tailored to your loan size.</p>
+        </article>
+        <article class="service-card">
+          <div class="icon">🤝</div>
+          <h3>Flexible terms</h3>
+          <p>Choose a repayment period that matches your budget, from short-term relief to longer-term growth.</p>
+        </article>
+        <article class="service-card">
+          <div class="icon">💡</div>
+          <h3>Local support</h3>
+          <p>Work with our SACCO team to get guidance, documentation support, and follow-up at every step.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-section">
+      <div class="loan-info">
+        <h2>Loan calculator</h2>
+        <p>Estimate your monthly payment before applying. Adjust the term and rate to compare financing options.</p>
+        <ul class="check-list">
+          <li>Development loans for income generating activities</li>
+          <li>Emergency loans for urgent household needs</li>
+          <li>School fees loans for dependents and tuition</li>
+          <li>Business loans for inventory, expansion, and working capital</li>
+          <li>Repayment support based on affordable monthly installments</li>
+        </ul>
+      </div>
+      <form class="tool-panel" id="loan-form">
+        <label>Loan amount (KSh)<input type="number" id="amount" min="1000" step="500" value="100000" required></label>
+        <label>Annual interest rate (%)<input type="number" id="rate" min="1" max="30" step="0.1" value="12" required></label>
+        <label>Repayment period (months)<input type="number" id="months" min="1" max="84" value="24" required></label>
+        <button class="btn primary full" type="submit">Calculate</button>
+        <div class="result-box" id="loan-result" aria-live="polite">Enter values and calculate repayment.</div>
+      </form>
+    </section>
+
+    <section class="section muted">
+      <div class="section-heading">
+        <p class="eyebrow">Loan types</p>
+        <h2>Find the right loan for your goals</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>Development loan</h3>
+          <p>Support for home improvements, farm upgrades, and community projects with manageable repayment.</p>
+        </article>
+        <article class="service-card">
+          <h3>Emergency loan</h3>
+          <p>Fast access to cash for medical, repair, or urgent household expenses when you need it most.</p>
+        </article>
+        <article class="service-card">
+          <h3>School fees loan</h3>
+          <p>Cover tuition, uniforms, and supplies for your children with a repayment plan that fits the school calendar.</p>
+        </article>
+        <article class="service-card">
+          <h3>Business loan</h3>
+          <p>Finance inventory, expansion, and working capital for small businesses and entrepreneurial ventures.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">How it works</p>
+        <h2>Three simple steps to apply</h2>
+        <p>Preparing your application is easy. Follow these steps to move from planning to funding.</p>
+      </div>
+      <div class="two-column">
+        <div class="info-panel">
+          <h3>1. Confirm eligibility</h3>
+          <p>Make sure you are a registered SACCO member and have the required documents ready.</p>
+        </div>
+        <div class="info-panel">
+          <h3>2. Submit your application</h3>
+          <p>Complete the form and provide copies of your ID, membership statement, and any required guarantor details.</p>
+        </div>
+        <div class="info-panel">
+          <h3>3. Receive funds</h3>
+          <p>Once approved, funds are disbursed to your account or to the service provider for school fees and emergency payments.</p>
+        </div>
+        <div class="info-panel">
+          <h3>Member benefits</h3>
+          <p>Enjoy clear terms, personal support, and the confidence of borrowing from a trusted local SACCO.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>What rates do you offer?</h3>
+          <p>Rates start at 10% per year depending on loan type and repayment term. Use the calculator to estimate monthly costs.</p>
+        </article>
+        <article class="service-card">
+          <h3>How long does approval take?</h3>
+          <p>Most applications are reviewed within a few working days. Fast service helps you access funds when you need them.</p>
+        </article>
+        <article class="service-card">
+          <h3>Can I repay early?</h3>
+          <p>Yes. Early repayment is welcome and helps reduce total interest. Check with our office for the latest terms.</p>
+        </article>
+        <article class="service-card">
+          <h3>What documents are required?</h3>
+          <p>Bring your national ID, SACCO membership information, proof of income, and any guarantor details if requested.</p>
+        </article>
+      </div>
+    </section>
+
+    <nav class="pagination" aria-label="Page navigation">
+      <a class="page-link prev" href="services.html">Previous</a>
+      <a class="page-link" href="services.html">3</a>
+      <a class="page-link current" href="loans.html">4</a>
+      <a class="page-link" href="contact.html">5</a>
+      <a class="page-link next" href="contact.html">Next</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer"><p>&copy; 2026 County SACCO.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
